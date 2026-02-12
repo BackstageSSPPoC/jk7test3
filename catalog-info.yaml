@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: jk7test3
+  description: Python app that displays time - named jk7test3
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/jk7test3
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/jk7test3/main
+    argocd/app-name: jk7test3
+    argocd/instance-name: main
+
+spec:
+  type: service
+  owner: development
+
+  lifecycle: experimental
